@@ -1,0 +1,13 @@
+{
+  "name": "sprinklr",
+  "description": "Sprinklr MCP connector and Agent Skills for Claude. OAuth remote server at mcp.sprinklr.com.",
+  "version": "1.0.0",
+  "icon": "./Sprinklr Icon.png",
+  "author": {
+    "name": "Sprinklr",
+    "url": "https://www.sprinklr.com"
+  },
+  "homepage": "https://github.com/sprinklr-inc/mcp-server-guide",
+  "repository": "https://github.com/sprinklr-inc/mcp-server-guide",
+  "keywords": ["sprinklr", "mcp", "reporting", "social", "listening"]
+}

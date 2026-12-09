@@ -1,0 +1,10 @@
+{
+  "prompts": [
+    {
+      "name": "social-reporting-workflow",
+      "description": "How to work on Social reporting questions with this MCP scope.",
+      "arguments": [],
+      "template": "Discover with social_search_reports / social_search_fields. Resolve labels with social_lookup_values; enrich IDs with social_get_entity_info when needed. Fetch numbers with social_fetch_widget_data (complete widget_request, matching engine). For inbound comment text or themes, use social_fetch_sampled_comments — not social_fetch_widget_data. Keep widget_request and page_size identical across pages. Compute shares and rankings in the sandbox; never invent figures."
+    }
+  ]
+}

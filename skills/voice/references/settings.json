@@ -1,0 +1,7 @@
+{
+  "engines": [
+    "SERVICE_ANALYTICS",
+    "VOICE"
+  ],
+  "openSources": true
+}

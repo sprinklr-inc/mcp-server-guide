@@ -1,0 +1,17 @@
+{
+  "name": "sprinklr",
+  "owner": {
+    "name": "Sprinklr",
+    "url": "https://www.sprinklr.com"
+  },
+  "metadata": {
+    "description": "Sprinklr MCP connector and Agent Skills for Claude"
+  },
+  "plugins": [
+    {
+      "name": "sprinklr",
+      "source": "./",
+      "description": "Remote Sprinklr MCP server (OAuth) plus skills for Social, Ads, Listening, Voice, and Service Analytics."
+    }
+  ]
+}

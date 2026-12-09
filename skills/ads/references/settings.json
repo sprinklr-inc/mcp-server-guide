@@ -1,0 +1,11 @@
+{
+  "engines": ["PAID", "PAID_OWNED_EARNED"],
+  "openSources": true,
+  "defaultEngine": "PAID",
+  "defaultReport": "DAILY_AD_STAT",
+  "dashboardModules": ["PAID"],
+  "sources": [
+    {"report": "DAILY_AD_STAT", "engine": "PAID", "description": "Cross-channel paid advertising performance at initiative / ad set / ad levels."},
+    {"report": "PAID_OWNED_EARNED_STAT", "engine": "PAID_OWNED_EARNED", "description": "Combined paid, owned and earned views — organic vs paid splits and boosted-post analysis."}
+  ]
+}

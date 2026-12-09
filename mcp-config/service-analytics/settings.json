@@ -1,0 +1,15 @@
+{
+  "engines": ["SERVICE_ANALYTICS"],
+  "openSources": true,
+  "defaultEngine": "SERVICE_ANALYTICS",
+  "defaultReport": "CASE_SUMMARY_REPORT",
+  "sources": [
+    {"report": "CASE_SUMMARY_REPORT", "engine": "SERVICE_ANALYTICS", "description": "Case KPIs for digital service: case count, case handle time, predicted CSAT score and AI evaluation score, by contact driver, channel or agent."},
+    {"report": "CASE_LEVEL_ANALYTICS", "engine": "SERVICE_ANALYTICS", "description": "Conversation Analytics case breakdowns: channel, topic name, topic type and agent."},
+    {"report": "VOICE_AGENT_PERFORMANCE_V2", "engine": "SERVICE_ANALYTICS", "description": "Voice agent performance: average handle time, talk, hold and ACW time, connected and offered calls, transfers, dead air, mute and per-agent CSAT delta."},
+    {"report": "VOICE_QUEUE_REPORT", "engine": "SERVICE_ANALYTICS", "description": "Voice queue performance per assignment: queue handle time, wait time, abandoned calls, service level, transfer rate and call volume by work queue."},
+    {"report": "DIGITAL_AGENT_PERFORMANCE_REPORT", "engine": "SERVICE_ANALYTICS", "description": "Digital (non-voice) agent performance: contacts handled, first response time, handle time (assigned duration) and per-agent CSAT delta, by agent and channel."},
+    {"report": "AGENT_STATUS_REPORT_V2", "engine": "SERVICE_ANALYTICS", "description": "Agent status activity: time in each status, status changes, login and logout, and availability."},
+    {"report": "SURVEY_REPORT_V2", "engine": "SERVICE_ANALYTICS", "description": "Survey summary: survey CSAT and NPS scores and responses."}
+  ]
+}

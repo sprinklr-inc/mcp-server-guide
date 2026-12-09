@@ -1,0 +1,65 @@
+{
+
+  "name": "sprinklr",
+  "version": "1.0.0",
+  "description": "Sprinklr MCP connector and Agent Skills for ChatGPT and Codex. OAuth remote server at mcp.sprinklr.com.",
+  "author": {
+    "name": "Sprinklr",
+    "email": "saurav.sutradhar@sprinklr.com",
+    "url": "https://www.sprinklr.com"
+  },
+  "homepage": "https://www.sprinklr.com",
+  "repository": "https://github.com/sprinklr-inc/mcp-server-guide",
+  "keywords": [
+    "sprinklr",
+    "unified cxm",
+    "customer experience management",
+    "customer intelligence",
+    "voice of customer",
+    "social listening",
+    "sentiment analysis",
+    "brand monitoring",
+    "brand health",
+    "trend detection",
+    "consumer insights",
+    "competitor benchmarking",
+    "competitive intelligence",
+    "crisis monitoring",
+    "social media analytics",
+    "content performance",
+    "engagement analytics",
+    "omnichannel analytics",
+    "customer care analytics",
+    "contact center analytics",
+    "outbound voice campaigns",
+    "marketing insights",
+    "cx analytics"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Sprinklr",
+    "shortDescription": "Unified customer insights",
+    "longDescription": "Bring Sprinklr's unified customer intelligence into OpenAI. Ask questions in plain language and get answers grounded in live listening, social, customer service and voice data, all within your existing Sprinklr permissions and security controls.\n\nGive every customer-facing team one place to ask. Insights teams can see what's driving sentiment, share of voice and emerging themes, then trace each trend back to the conversations behind it. Marketing teams can see which content and channels drive engagement. Service leaders can track case volumes, response times and resolution trends. Voice teams can see how their outbound campaigns are performing. Every answer explains what changed and why it matters, with no dashboards to build and no exports to download.\n\nRead-only by design. Sprinklr MCP analyses your data but never publishes, replies or changes anything in Sprinklr. If your Sprinklr admin set up this connector for your organisation, your answers cover only the workspaces and role you already have access to.",
+    "developerName": "Sprinklr",
+    "category": "Data & Analytics",
+    "capabilities": ["Read"],
+    "websiteURL": "https://www.sprinklr.com",
+    "supportURL": "https://developer.sprinklr.com/guides/sprinklr-mcp",
+    "privacyPolicyURL": "https://sprinklr.com/privacy",
+    "termsOfServiceURL": "https://www.sprinklr.com/terms",
+    "defaultPrompt": [
+      "What's driving the shift in sentiment about our brand this week, and which conversations are behind it?",
+      "Which content types drove the most engagement on Instagram last quarter, and how did that compare with LinkedIn?",
+      "Break down case volume by channel for November and flag any unusual spikes in response times."
+    ],
+    "brandColor": "#0E61F6",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/connect-sprinklr/SKILL.md"
+    }
+  }
+}

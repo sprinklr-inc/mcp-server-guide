@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.sprinklr.mcp/mcp",
+  "title": "Sprinklr MCP Server",
+  "description": "Remote Sprinklr MCP server: reporting, dashboards, listening, voice, and service analytics tools over OAuth.",
+  "repository": {
+    "url": "https://github.com/sprinklr-inc/mcp-server-guide",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprinklr.com/mcp"
+    }
+  ]
+}

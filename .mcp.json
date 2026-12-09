@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sprinklr": {
+      "type": "http",
+      "url": "https://mcp.sprinklr.com/mcp",
+      "oauth_resource": "https://mcp.sprinklr.com/mcp",
+      "_meta": {
+        "ideToolIconPath": "./Sprinklr Icon (burst).png"
+      }
+    }
+  }
+}

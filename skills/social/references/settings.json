@@ -1,0 +1,13 @@
+{
+  "engines": ["PLATFORM", "INBOUND_MESSAGE", "OUTBOUND_MESSAGE"],
+  "openSources": true,
+  "defaultEngine": "PLATFORM",
+  "defaultReport": "POST_INSIGHTS",
+  "dashboardModules": ["REPORTING"],
+  "sources": [
+    {"report": "POST_INSIGHTS", "engine": "PLATFORM", "description": "Published post performance (publication-dated metrics on owned posts)."},
+    {"report": "ACCOUNT_INSIGHTS", "engine": "PLATFORM", "description": "Account / page / profile metrics (followers, page views, account-level aggregations)."},
+    {"report": "INBOUND_MESSAGE", "engine": "INBOUND_MESSAGE", "description": "Received comments, replies and direct messages — not exclusively public comments."},
+    {"report": "OUTBOUND_MESSAGE", "engine": "OUTBOUND_MESSAGE", "description": "Outgoing message lifecycle (draft, scheduled, published, failed)."}
+  ]
+}

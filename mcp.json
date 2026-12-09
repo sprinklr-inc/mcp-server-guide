@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sprinklr": {
+      "type": "streamable-http",
+      "url": "https://mcp.sprinklr.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.sprinklr.com/oauth/authorize",
+            "tokenUrl": "https://mcp.sprinklr.com/oauth/token",
+            "authorizationServerBase": "https://mcp.sprinklr.com",
+            "resource": "https://mcp.sprinklr.com/mcp",
+            "client": {
+              "mode": "provided",
+              "tokenEndpointAuthMethod": "client_secret_post"
+            },
+            "baseScopes": ["mcp:tools", "offline_access"]
+          }
+        }
+      }
+    }
+  }
+}

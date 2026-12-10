@@ -1,0 +1,26 @@
+name: Codex plugin zip
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  codex-zip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match tag to VERSION
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          FILE="$(tr -d '[:space:]' < VERSION)"
+          if [[ "$TAG" != "$FILE" ]]; then
+            echo "tag v$TAG does not match VERSION ($FILE)" >&2
+            exit 1
+          fi
+      - name: Build zip
+        run: ./scripts/build-codex-zip.sh "${GITHUB_REF_NAME#v}"
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/sprinklr-codex-plugin-*.zip

@@ -10,7 +10,7 @@ One GitHub repo is enough for ChatGPT, Codex, and Claude. Do not add a second re
 
 Root `plugin.json` (`extensions.com.openai`) plus `mcp.json` is the portable Agent Plugin. `.codex-plugin/plugin.json` is the Codex compatibility overlay (same skills and `mcp.json`; no `.app.json` until ChatGPT issues a real `asdk_app_…` id). `.claude-plugin/` is Claude only.
 
-`mcp.json` is Streamable HTTP + OAuth **authorization code + PKCE (S256)**. Resource identifier is `https://mcp.sprinklr.com/mcp` (matches gateway protected-resource metadata). Sprinklr does **not** support DCR or CIMD. ChatGPT must use a **pre-registered** confidential client (`client.mode: provided`, `client_secret_post`). Put the client id in `mcp.json` when that app exists; enter the secret in the ChatGPT dashboard, never in the zip.
+`mcp.json` is Streamable HTTP + OAuth **authorization code + PKCE (S256)**. Resource identifier is `https://mcp.sprinklr.com/mcp` (matches gateway protected-resource metadata). Sprinklr does **not** support DCR or CIMD. ChatGPT uses a **pre-registered** confidential client (`client.mode: provided`, `client_secret_post`). Do **not** put `clientId` or the client secret in the zip; enter them in the ChatGPT dashboard.
 
 **ChatGPT**
 
